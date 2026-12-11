@@ -23,9 +23,10 @@ Inspections: 76,360
 
 ## Key Findings
 
-- Inspection volume increased over time, but need to explore how many are repeat inspections.
-- There are almost double satisfactory over unsatisfactory results.
-- A small number of violation categories accounted for a large share of citations.
+- Inspection activity increased from 6,378 inspections in 2021 to 17,255 inspections in 2026.
+- The number of unique businesses inspected nearly doubled during the study period.
+- Inspection grouth exceeded business growth, increasing inspections per business from 1.09 to 1.50.
+- A sharp increase in educational inspections occurred in 2026, suggesting a change in inspection practices or outreach efforts.
 
 ## Recommendations
 
