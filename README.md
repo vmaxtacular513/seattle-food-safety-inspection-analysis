@@ -23,6 +23,16 @@ Inspections: 76,360
 
 ## Key Findings
 
+- Inspection volume increased over time, but need to explore how many are repeat inspections.
+- There are almost double satisfactory over unsatisfactory results.
+- A small number of violation categories accounted for a large share of citations.
+
+## Recommendations
+
+- Focus on the most common violations.
+- Monitor repeat offenders.
+- Prioritize inspections for higher-risk establishments.
+
 
 ## Tools
 
