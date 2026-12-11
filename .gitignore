@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.__pycache__.env
+.vscode/settings.json
+
+*Copy1.csv
