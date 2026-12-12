@@ -2,7 +2,7 @@
 
 ## Background
 
-I spent 20 years working as a chef and wanted to explore Seattle food establishment inspection data to better understand food safety patterns and inspection outcomes.
+I spent 20 years working as a chef and wanted my first analytics project to connect with an industry I know well. Using Seattle food establishment inspection data, I explored inspection outcomes, violation patterns, and factors associated with follow-up inspections across more tha 12,000 businesses.
 
 ## Dataset
 
@@ -24,9 +24,11 @@ Inspections: 76,360
 ## Key Findings
 
 - Inspection activity increased from 6,378 inspections in 2021 to 17,255 inspections in 2026.
-- The number of unique businesses inspected nearly doubled during the study period.
+- The number of unique businesses inspected nearly doubled during the study period, increasing from 5,842 to 11,519 businesses.
 - Inspection grouth exceeded business growth, increasing inspections per business from 1.09 to 1.50.
-- A sharp increase in educational inspections occurred in 2026, suggesting a change in inspection practices or outreach efforts.
+- RED violations (foodborne illness risk factors) accounted for approximately 72% of violations observed durning return inspections, compared with approximately 49% during routine inspections.
+- RED violations were also strongly associated with unsatisfactory inspection outcomes, accounting for approximately 64% of violations in unsatisfactory inspections.
+- Educational inspections increases sharply in 2026, suggesting a potential change in inspection practices or public health outreach efforts.
 
 ## Recommendations
 
@@ -42,7 +44,12 @@ Inspections: 76,360
 - Jupyter Notebook
 - Matplotlib
 
-## Project Structure
+## Methodology
+- Cleaned and transformed inspection records using Python and Pandas.
+- Created separate inspection-level and violation-level datasets.
+- Analyzed inspection trends, inspection outcomes, violation types, and inspection frequency.
+- Calculated inspection rates and violation distributions.
+- Visualized findings using Matplotlib.
 
 ## Project Structure
 
@@ -83,3 +90,8 @@ Seattle-Food-Safety-Inspections/
 - **notes/** contains project planning documents and business summaries.
 - **sql/** is reserved for SQL queries used to analyze the data.
 - **README.md** provides an overview of the project, methodology, findings, and recommendations.
+
+## Limitations
+- This analysis identifies associations within the dataset but does not establish causation.
+- The dataset only includes inspected establishments and does not represent all Seattle food businesses.
+- External factors such as restaurant openings, closures, staffing levels and policy changes were not included in the analysis.
